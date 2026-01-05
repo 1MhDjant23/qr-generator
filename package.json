@@ -1,0 +1,25 @@
+{
+  "name": "qr-generator",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/1MhDjant23/qr-generator.git"
+  },
+  "keywords": [],
+  "author": "Mohamed Ait Tajante",
+  "license": "",
+  "bugs": {
+    "url": "https://github.com/1MhDjant23/qr-generator/issues"
+  },
+  "homepage": "https://github.com/1MhDjant23/qr-generator",
+  "description": "a program that accept url input from user and generate a QR-code as png image.",
+  "dependencies": {
+    "inquirer": "^13.1.0",
+    "qr-image": "^3.2.0"
+  }
+}
